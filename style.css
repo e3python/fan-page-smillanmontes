@@ -1,0 +1,39 @@
+/* Style for the whole page */
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Main title styling */
+h1 {
+    color: #e60000;
+}
+
+/* Section headers */
+h3 {
+    color: #333333;
+}
+
+/* Paragraph styling */
+p {
+    color: #555555;
+    font-size: 16px;
+}
+
+/* Image styling */
+img {
+    width: 300px;
+    margin: 10px;
+}
+
+/* Smaller image */
+.small-image {
+    width: 150px;
+}
+
+/* List styling */
+ul {
+    list-style-type: square;
+    color: #222222;
+}
